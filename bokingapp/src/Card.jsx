@@ -18,14 +18,14 @@ function Card({id,image,info,price,name, removetoure}){
             </div>
             <div className="description">
                 {description}
-            <span className="read-more" onClick={readmorehandler}>
+            <span className="read-more" onClick={readmorehandler}>  // switch logic 
                 {readmore ? `show less` : `read-more`}
             </span>  
-
+ 
                </div>
             </div>
            
-         <button onClick={()=> removetoure(id)}>Not interested</button>
+         <button  className="btn-red"    onClick={()=> removetoure(id)}>Not interested</button>
         </div>
     )
 }
